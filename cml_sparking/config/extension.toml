@@ -1,0 +1,27 @@
+[package]
+title = "Sparking"
+version = "1.0.0"
+authors = ["Chungmin Liu"]
+description = "Add welding sparks and an arc light to Xform emitters created from Stage > Create."
+readme = """
+# Sparking
+[LinkedIn](https://www.linkedin.com/in/idkfa/)
+"""
+changelog = """
+## 1.0.0
+- Initial release.
+- Adds Stage > Create > Sparking emitters with per-emitter spark, trail, light, and physics settings.
+- Redirects selection of spark children to the parent Sparking.
+"""
+preview_image = "cml_sparking.png"
+icon = "cml_sparking_icon.png"
+
+[dependencies]
+"omni.kit.commands" = {}
+"omni.timeline" = {}
+"omni.kit.context_menu" = {}
+"omni.kit.widget.stage" = {}
+"omni.usd" = {}
+
+[[python.module]]
+name = "cml_sparking"

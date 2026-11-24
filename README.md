@@ -18,10 +18,35 @@ Alternatively, append this argument to the Isaac Sim launch command:
 
 Open **Window > Extensions** and enable the extensions you want to use:
 
+- `cml_sparking`
 - `cml_minimap`
 - `cml_conveyor_sketcher`
 - `cml_dominoes`
 - `cml_tracking`
+
+## Sparking
+
+Add welding sparks and an arc light to any Xform, controlled from the Property panel.
+
+![Sparking demo](cml_sparking/cml_sparking.gif)
+
+### Features
+
+- Adds a **Sparking** Xform from **Stage > Create**. Names stay unique across the stage: `Sparking`, `Sparking_01`, and so on.
+- Sparks spray along the Sparking's local up axis (+Y on Y-up stages, +Z on Z-up stages), with gravity pointing toward world down.
+- Places an arc light and a small marker sphere at the Sparking's origin.
+- Sparks and light are active only while the timeline is playing and `sparking:welding` is enabled.
+- Spark rate, speed, cone angle, distance, lifetime, trail, colors, light, and gravity scale are editable per Sparking.
+- Clicking a spark trail, the arc light, or the marker selects the parent Sparking.
+
+### Use
+
+1. Open a USD stage. Optionally select the prim to place the Sparking under, then right-click in the Stage and choose **Create > Sparking**.
+2. Move and rotate the Sparking to the nozzle position.
+3. In the Property panel, enable `sparking:welding` and adjust the other `sparking:*` attributes.
+4. Press **Play**.
+
+Each Sparking runs its own emitter with no global spark limit, so cost grows with the number of welding Sparkings and their `sparksPerSecond`.
 
 ## Minimap
 
