@@ -29,6 +29,8 @@ Convert an image into a colorful domino block display in Isaac Sim.
 
 ![Dominoes Image Generator demo](cml_dominoes/cml_dominoes.gif)
 
+Demo image used with permission from Edmar Mendizabal (NVIDIA).
+
 ### Features
 
 - Generates one colored domino per image pixel. Supports PNG, JPG, JPEG, BMP, TIF, TIFF, and WEBP images.
